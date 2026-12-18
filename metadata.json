@@ -1,0 +1,6 @@
+{
+  "name": "Rail Runner",
+  "description": "Fast-paced 3D subway endless runner. Dodge oncoming trains, grind across train roofs, collect golden coins, and ride hoverboards across a vibrant sunlit rail yard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

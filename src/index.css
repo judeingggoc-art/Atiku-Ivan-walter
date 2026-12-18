@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #6ab4e8;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: 'Barlow Condensed', 'Impact', system-ui, sans-serif;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 2px 0 rgba(15, 23, 42, 0.72), 0 4px 12px rgba(15, 23, 42, 0.35);
+}
+
+.title-btn-shadow {
+  box-shadow: 0 6px 0 #9a3412, 0 12px 24px rgba(15, 23, 42, 0.35);
+}
+
+.title-btn-shadow:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #9a3412, 0 4px 10px rgba(15, 23, 42, 0.35);
+}
+
+.secondary-btn-shadow {
+  box-shadow: 0 4px 0 #0f172a, 0 8px 18px rgba(15, 23, 42, 0.25);
+}
+
+.secondary-btn-shadow:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #0f172a, 0 3px 8px rgba(15, 23, 42, 0.25);
+}
